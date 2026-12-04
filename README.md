@@ -6,12 +6,8 @@ This repository contains 32-bit x86 NASM assembly programs developed and tested 
 
 The project is organized with source files under `src/`, automated build targets in a root-level `Makefile`, and technical documentation in this `README.md`.
 
-### Screenshot: Repository Structure and Environment Setup
-* **What to capture:** A screenshot of your terminal in the repository root (`ls -la` and `ls -la src/`) showing `README.md`, `Makefile`, `asm_io.inc`, `asm_io.asm`, `driver.c`, and all task `.asm` files.
+<img width="844" height="541" alt="image" src="https://github.com/user-attachments/assets/c2b11382-9cef-4d01-aa65-b1ba98feaf43" />
 
-```text
-[INSERT SCREENSHOT HERE: Repository Structure and Environment Setup]
-```
 
 ---
 
@@ -34,12 +30,9 @@ call print_int
 call print_nl
 ```
 
-### Screenshot: Task 1 (`task1`) Execution
-* **What to capture:** A screenshot showing the `.data` and `.text` sections of `task1.asm` alongside the terminal output of running `./src/task1`.
+<img width="853" height="559" alt="image" src="https://github.com/user-attachments/assets/c9849842-9376-486c-a0d4-6d96b48510e8" />
+<img width="626" height="38" alt="image" src="https://github.com/user-attachments/assets/59b5d876-2c21-4bf9-ac56-b42da1f50afb" />
 
-```text
-[INSERT SCREENSHOT HERE: Task 1 Global Addition Output]
-```
 
 ### `task1_2.asm` (Interactive Integer Input and Addition)
 
@@ -57,12 +50,9 @@ call print_int
 call print_nl
 ```
 
-### Screenshot: Task 1.2 (`task1_2`) Execution and 32-Bit Limit Test
-* **What to capture:** A screenshot of the input/addition logic in `task1_2.asm` and terminal runs showing both normal integer addition and boundary behavior near `2147483647`.
+<img width="821" height="575" alt="image" src="https://github.com/user-attachments/assets/a363c250-785f-4011-9988-6cca449e8631" />
+<img width="653" height="135" alt="image" src="https://github.com/user-attachments/assets/1ec88b84-9635-4d43-9b58-623a49e1fdcd" />
 
-```text
-[INSERT SCREENSHOT HERE: Task 1.2 Interactive Addition Output]
-```
 
 ---
 
@@ -95,11 +85,12 @@ mov ecx, eax
     loop .print_loop
 ```
 
-### Screenshot: Task 2 (`task2_welcome`) Validation and Loop Output
-* **What to capture:** A screenshot showing the conditional jump block in `task2_welcome.asm` and terminal runs testing an invalid count (such as `50` or `100`) and a valid count (such as `52`).
+<img width="862" height="580" alt="image" src="https://github.com/user-attachments/assets/a7b912a5-3012-4df0-872c-d03e5955c22e" />
+<img width="695" height="180" alt="image" src="https://github.com/user-attachments/assets/f484932c-e5e2-492c-a9f2-971f66e6c647" />
+<img width="662" height="139" alt="image" src="https://github.com/user-attachments/assets/54b9c0ba-8c88-4a57-b0af-5246b1eb89ba" />
 
-```text
-[INSERT SCREENSHOT HERE: Task 2 Welcome Validation and Loop Output]
+
+
 ```
 
 ### `task2_sum100.asm` (100-Element Array Initialization and Summation)
@@ -117,11 +108,9 @@ mov eax, 0
     jmp .sum_loop
 ```
 
-### Screenshot: Task 2 (`task2_sum100`) Execution
-* **What to capture:** A screenshot showing the scaled-index loop in `task2_sum100.asm` and the terminal output displaying `Sum of 1..100: 5050`.
+<img width="866" height="653" alt="image" src="https://github.com/user-attachments/assets/5bd9fc37-aa0b-4730-9f7d-d66cbc9789f4" />
+<img width="665" height="34" alt="image" src="https://github.com/user-attachments/assets/1ffe664d-c754-4c7e-8f23-ae05ea1c6454" />
 
-```text
-[INSERT SCREENSHOT HERE: Task 2 Sum 100 Output]
 ```
 
 ### `task2_range.asm` (Sub-Range Validation and Partial Sum)
@@ -137,12 +126,10 @@ cmp eax, ebx
 jg .bad_range
 ```
 
-### Screenshot: Task 2 (`task2_range`) Valid and Invalid Range Tests
-* **What to capture:** A screenshot showing the range validation instructions in `task2_range.asm` and terminal runs for both a valid range (for example `1` to `10` giving `55`) and an invalid range (for example `20` to `10`).
+<img width="893" height="837" alt="image" src="https://github.com/user-attachments/assets/ce1b8956-3b8b-4c70-a613-846a5f6b756d" />
+<img width="720" height="206" alt="image" src="https://github.com/user-attachments/assets/ec286840-030c-41b3-add3-67099f44a3a3" />
 
-```text
-[INSERT SCREENSHOT HERE: Task 2 Range Sum Output]
-```
+
 
 ---
 
@@ -162,9 +149,7 @@ clean:
 
 Running `make` executes the default `all` target to produce all task binaries in `src/`, whereas `make clean` deletes intermediate object files and compiled executables.
 
-### Screenshot: `make` and `make clean` Execution
-* **What to capture:** A screenshot showing the rules in `Makefile` alongside terminal output from running `make` and `make clean`.
+<img width="851" height="798" alt="image" src="https://github.com/user-attachments/assets/e8e39d37-18a3-468d-90df-d28033a83462" />
+<img width="788" height="507" alt="image" src="https://github.com/user-attachments/assets/e35344e1-1c64-4788-935f-6cf6ded11652" />
 
-```text
-[INSERT SCREENSHOT HERE: Make Build and Clean Output]
 ```
