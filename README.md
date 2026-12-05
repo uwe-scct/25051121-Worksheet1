@@ -1,4 +1,4 @@
-# UFCFWK-15-2 Operating Systems: Worksheet 1 (An Echo of Assembler)
+# UFCFWK-15-2 Operating Systems: Worksheet 1 (An Echo of Assembler) by Prachyo Priyodip (25051121)
 
 ## Overview
 
